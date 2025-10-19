@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SmartTransport Fleet Management System/1.0.0": {
+        "runtime": {
+          "SmartTransport Fleet Management System.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartTransport Fleet Management System/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

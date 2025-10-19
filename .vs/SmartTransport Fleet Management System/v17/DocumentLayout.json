@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\programming\\C#\\SmartTransport Fleet Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|e:\\programming\\c#\\smarttransport fleet management system\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|solutionrelative:vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|e:\\programming\\c#\\smarttransport fleet management system\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|solutionrelative:car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|e:\\programming\\c#\\smarttransport fleet management system\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|solutionrelative:truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|e:\\programming\\c#\\smarttransport fleet management system\\electricscooter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|solutionrelative:electricscooter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|e:\\programming\\c#\\smarttransport fleet management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3FCD2C-3DE7-41B7-BEC6-49E07AAE1FFA}|SmartTransport Fleet Management System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ElectricScooter.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\SmartTransport Fleet Management System\\ElectricScooter.cs",
+              "RelativeDocumentMoniker": "ElectricScooter.cs",
+              "ToolTip": "E:\\programming\\C#\\SmartTransport Fleet Management System\\ElectricScooter.cs",
+              "RelativeToolTip": "ElectricScooter.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T11:45:55.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Truck.cs",
+              "RelativeDocumentMoniker": "Truck.cs",
+              "ToolTip": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Truck.cs",
+              "RelativeToolTip": "Truck.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:03:25.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Car.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Car.cs",
+              "RelativeDocumentMoniker": "Car.cs",
+              "ToolTip": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Car.cs",
+              "RelativeToolTip": "Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T21:58:14.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Vehicle.cs",
+              "ToolTip": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Vehicle.cs",
+              "RelativeToolTip": "Vehicle.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwCwAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T21:37:11.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\programming\\C#\\SmartTransport Fleet Management System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T21:36:43.041Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
